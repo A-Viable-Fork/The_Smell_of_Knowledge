@@ -1,0 +1,12 @@
+{
+  "dirs": {
+    ".": "The working paper The Smell of Knowledge: verification as a problem of matching variety."
+  },
+  "docs": {
+    "README.md": "What the paper argues and which files hold it.",
+    "The_Smell_of_Knowledge_v1_5.md": "The paper, version 1.5, as Markdown.",
+    "The_Smell_of_Knowledge_v1_5.pdf": "The paper, version 1.5, as PDF.",
+    "infra.json": "Which of the shared kit's checks this repository runs.",
+    "infra.lock.json": "Pins the vendored kit in .infra/ to a Repo-Infrastructure commit; written by its vendor tool."
+  }
+}
